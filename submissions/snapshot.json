@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T09:43:10Z",
+  "generated_at": "2026-12-16T09:47:14Z",
   "installation_id": "3f4ffb25-fb10-4a28-adff-47e63696a334",
   "integrity_flags": [],
-  "log_head_hash": "f20e21b042387f626d0e315154a9d95a29031ae1c72e146864eac93a58dc1c15",
-  "log_head_seq": 112,
-  "previous_commit": "2aa70e5a851db28bd00cbec4ce67460603712135",
-  "previous_snapshot_hash": "d6da8bf7e7b19cc4275ab79677c2ee20f45d99fe01b2b18ad01ffacbba287d96",
+  "log_head_hash": "7fad2cbeab37bac3a7022e866ed2c9baaaaa1a28ddb76baa89354cf8d552c558",
+  "log_head_seq": 115,
+  "previous_commit": "2aedae03eb50995362619d474472fc318b3a61e8",
+  "previous_snapshot_hash": "682a59bed16bd07a961d8fece77ce3d29f744b71ee80fe09c615d71929188cc1",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "61194cf3-19c0-46ba-9481-7b672a2b1912",
+  "snapshot_id": "4a6d4520-a52e-4b96-87e7-7cea6165eecf",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -619,9 +619,12 @@
         "activities": [
           {
             "activity_id": "m6-climbing-stairs",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 2,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-match-clues",
@@ -643,7 +646,7 @@
           },
           {
             "activity_id": "m6-predict-memo",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -747,13 +750,13 @@
             "passed": true
           }
         ],
-        "activities_passed": 9,
+        "activities_passed": 10,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 428
+    "xp_total": 433
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
@@ -778,6 +781,7 @@
     "work/m5-recursion-trees-grids/m5-islands.py",
     "work/m5-recursion-trees-grids/m5-max-depth.py",
     "work/m5-recursion-trees-grids/m5-power-of-two.py",
+    "work/m6-revision-lab/m6-climbing-stairs.py",
     "work/m6-revision-lab/m6-search-insert.py",
     "work/m6-revision-lab/m6-two-sum.py",
     "work/m6-revision-lab/m6-valid-anagram.py"
